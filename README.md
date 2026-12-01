@@ -1,9 +1,9 @@
 <h1 align="center">Hi👋, I'm Turgay</h1>
-<h3 align="center">A Penetration Tester from Turkey</h3>
+<h3 align="center">A Cyber Security Specialist from Turkey</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=turgaykara&label=Profile%20views&color=0e75b6&style=flat" alt="turgaykara" /> </p>
 
-- 🔭 I’m currently working on [Nesil Teknoloji](https://nesilteknoloji.com)
+- 🔭 I’m currently working on [RSU Consultancy](https://rsu.com.tr)
 
 - 🌱 I’m currently learning **Web Application Security**
 
